@@ -39,7 +39,7 @@ export function Footer() {
         <p className="text-muted-foreground text-xs">
           &copy; {new Date().getFullYear()} {siteConfig.name}. Built by{' '}
           <a
-            href="https://carboxy.dev"
+            href="https://carboxydev.com"
             target="_blank"
             rel="noopener noreferrer"
             className="text-foreground hover:text-primary font-medium transition-colors"
