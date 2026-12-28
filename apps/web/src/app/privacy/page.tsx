@@ -111,7 +111,7 @@ const SECTIONS = [
     content: [
       'If you have questions about this privacy policy or Anicite in general, you can reach us via:',
       `• **GitHub**: [${siteConfig.github}](${siteConfig.github})`,
-      `• **Website**: [carboxy.dev](https://carboxy.dev)`,
+      `• **Website**: [carboxydev.com](https://carboxydev.com)`,
     ],
   },
 ] as const;
